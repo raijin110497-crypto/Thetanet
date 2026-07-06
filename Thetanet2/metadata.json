@@ -1,0 +1,6 @@
+{
+  "name": "Thetanet Inventory System",
+  "description": "An offline inventory management system for internet supplies, designed to track stock levels and alert on low supplies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
